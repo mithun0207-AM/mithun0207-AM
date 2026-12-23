@@ -8,7 +8,7 @@ Building practical software, exploring defensive security, and learning by shipp
 
 [![GitHub](https://img.shields.io/badge/GitHub-mithun0207--AM-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mithun0207-AM)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mithun-b-m/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Coming%20Soon-16A34A?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/mithun0207-AM)
+[![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-LIVE-00ff88?style=for-the-badge&logo=googlechrome&logoColor=black)](https://mithun0207-AM.github.io/mithun-cybersecurity-portfolio/)
 
 </div>
 
